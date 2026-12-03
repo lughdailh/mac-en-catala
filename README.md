@@ -1,10 +1,10 @@
-# Mac en català · beta 0.1.1
+# Mac en català · beta 0.1.2
 
 **Beta experimental.** La compatibilitat no està garantida. Fes una còpia del Mac abans de canviar preferències i utilitza l’eina sota la teva responsabilitat. L’app guarda còpies dels canvis propis per poder-los desfer. No és una eina d’Apple ni activa Apple Intelligence en català.
 
 ## Descàrrega
 
-[Baixa Mac en català beta 0.1.1 (ZIP)](https://github.com/lughdailh/mac-en-catala/releases/download/v0.1.1/Mac-en-catala-beta-0.1.1.zip) · [Notes de la versió](https://github.com/lughdailh/mac-en-catala/releases/tag/v0.1.1)
+[Baixa Mac en català beta 0.1.2 (ZIP)](https://github.com/lughdailh/mac-en-catala/releases/download/v0.1.2/Mac-en-catala-beta-0.1.2.zip) · [Notes de la versió](https://github.com/lughdailh/mac-en-catala/releases/tag/v0.1.2)
 
 És una beta sense garantia. La fem servir i l'hem provat de manera limitada en un Mac propi: arrencada, avís inicial, inventari i previsualització. També s'han provat amb simulacions l'aplicació i la reversió de preferències. No ens fem responsables dels danys o pèrdues que en puguin derivar, en la mesura que la llei ho permet. No s'ha verificat l'ús d'Apple Intelligence després del canvi en un Mac net amb les proteccions de fàbrica.
 
