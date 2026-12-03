@@ -1,0 +1,5 @@
+Source: https://github.com/SkyBlue997/enableMacosAI
+Commit: b4c0807803e3b4b5358e4d8ec8b82273a3213998
+Component: perapp-zh
+License: Apache-2.0
+Changes: Catalan adaptation dated 2026-11-23, revised 2026-12-03 for Mac en català Beta. System preferences only; isolated state; no custom URL handler, LaunchAgent, forced restart, login window changes, eligibility changes, or scripts requiring elevation. Existing per-component languages and post-application changes are preserved.
